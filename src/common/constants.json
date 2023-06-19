@@ -1,0 +1,34 @@
+{
+  "messages": {
+    "app_info": "The application enables the derivation of ideal functions for a set of training data. Based on the ideal functions, further test data can then be assigned to the derived ideal functions.\nThe results can be visualized in different diagrams. If a MySQL database is connected, the results can also be saved persistently.",
+    "database_connected": "The connection to the database was successfully created.",
+    "database": "Please enter the name of the database to use (if it doesn't exist, it will be created).\nDatabase: ",
+    "determined": "The determination of the ideal functions have been calculated successfully.",
+    "password": "Please enter the password for your MySQL database.\nPassword: ",
+    "saved": "The data was saved successfully.",
+    "username": "Please enter the username for your MySQL database.\nUsername: ",
+    "welcome": "Welcome to the Python application for the study module DLMDWPMP01 'Programmieren mit Python'."
+  },
+  "questions": {
+    "app_info": "Would you like to learn more about the application?",
+    "connect": "Would you like to connect a MySQL database now?",
+    "connect_again": "Do you want to try again to connect to the database?",
+    "print_calculated_data": "Would you like to print one of the tables (train, ideal or test) into the console in order to be able to further analyze the data yourself?",
+    "print_further_data": "Would you like to print additional calculated data?",
+    "save_assignments": "The assignments of the ideal functions have been calculated successfully. Do you want to save them in your database?",
+    "show_assignments": "Would you like to visualize the assignments of the test data to the specific ideal functions?",
+    "show_ideal_functions": "Would you like to visualize the determined ideal functions based on the training data?",
+    "stop_assign": "In the loaded test data, ideal functions have already been assigned. Would you like to skip the recalculation of the ideal function assignment?"
+  },
+  "errors": {
+    "connect": "The connection to the database could not be set up. Please make sure that your MySQL database is reachable and the data you entered is correct.",
+    "load_data": "The data could not be loaded because there is no connection to the database.",
+    "save_data": "The data could not be saved because there is no connection to the database."
+  },
+  "info": {
+    "assignments_description": "This are the ideal functions (orange) with associated test data (blue). Residual sum of squares is less than 2.",
+    "assignments_title": "Ideal Function Assignments",
+    "ideal_functions_description": "This are the train data functions (orange) with their determined ideal functions (blue).",
+    "ideal_functions_title": "Ideal Functions"
+  }
+}
